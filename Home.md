@@ -8,4 +8,20 @@ API 명세서
   * 마이페이지조회
   * [회원가입](https://github.com/Bring-SOPT/Wonder-Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
   * 중복검사
+* 위치
+  * 주변 매장 조회
+  * 주변 매장 상세조회
 * [검색](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EA%B2%80%EC%83%89)
+* 매장
+  * 매장 상세 정보 조회
+* 메뉴
+  * 메뉴 리스트 조회
+  * 메뉴 상세 정보 조회
+* 장바구니
+  * 장바구니 메뉴 조회
+  * 장바구니 메뉴 추가
+  * 장바구니 수량 수정
+  * 장바구니 메뉴 삭제
+* 주문
+  * 주문 하기
+  * 현재 주문 내역 조회
