@@ -25,6 +25,6 @@ BASE URL : bomi.gq:8080
   * [장바구니 수량 수정](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%88%98%EB%9F%89-%EC%88%98%EC%A0%95)
   * [장바구니 메뉴 삭제](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EB%A9%94%EB%89%B4-%EC%82%AD%EC%A0%9C)
 * 주문
-  * 주문 하기
-  * 현재 주문 내역 조회
+  * [주문 하기](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EC%A3%BC%EB%AC%B8-%ED%95%98%EA%B8%B0)
+  * [현재 주문 내역 조회](https://github.com/Bring-SOPT/Wonder-Server/wiki/%ED%98%84%EC%9E%AC-%EC%A3%BC%EB%AC%B8-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)
 * 결제
