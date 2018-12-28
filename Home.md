@@ -9,7 +9,7 @@ BASE URL : bomi.gq:8080
   * [마이페이지조회](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80%EC%A1%B0%ED%9A%8C)
   * [회원가입](https://github.com/Bring-SOPT/Wonder-Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
   * [아이디 중복검사](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EC%A4%91%EB%B3%B5%EA%B2%80%EC%82%AC)
-  * 닉네임 중복검사
+  * [닉네임 중복검사](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A4%91%EB%B3%B5%EA%B2%80%EC%82%AC)
 * 위치
   * 주변 매장 조회
   * 주변 매장 상세조회
