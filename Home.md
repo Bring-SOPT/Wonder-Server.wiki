@@ -4,7 +4,7 @@ API 명세서
 
 BASE URL : bomi.gq:8080
 
-* [로그인](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+* [로그인](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8(%EC%99%84%EB%A3%8C))
 * 회원
   * [마이페이지조회](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80%EC%A1%B0%ED%9A%8C(%EC%99%84%EB%A3%8C))
   * [회원가입](https://github.com/Bring-SOPT/Wonder-Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85(%EC%99%84%EB%A3%8C))
