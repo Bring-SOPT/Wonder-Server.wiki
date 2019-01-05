@@ -17,7 +17,7 @@ BASE URL : bomi.gq:8080
   * [매장 상세 정보 조회](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EB%A7%A4%EC%9E%A5-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C(%EC%99%84%EB%A3%8C))
 * 메뉴
   * [메뉴 리스트 조회](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EB%A9%94%EB%89%B4-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C(%EC%99%84%EB%A3%8C))
-  * [메뉴 상세 정보 조회](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EB%A9%94%EB%89%B4-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+  * [메뉴 상세 정보 조회](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EB%A9%94%EB%89%B4-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C(%EC%99%84%EB%A3%8C))
 * 주문
   * [주문 하기](https://github.com/Bring-SOPT/Wonder-Server/wiki/%EC%A3%BC%EB%AC%B8%ED%95%98%EA%B8%B0(%EC%99%84%EB%A3%8C))
   * [현재 주문내역 리스트 조회](https://github.com/Bring-SOPT/Wonder-Server/wiki/%ED%98%84%EC%9E%AC-%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C(%EC%99%84%EB%A3%8C))
